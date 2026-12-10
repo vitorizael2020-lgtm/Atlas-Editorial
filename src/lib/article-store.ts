@@ -1,6 +1,8 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
-import { articles as seedArticles } from "./content";
+import bundledArticlesJson from "../../data/articles.json";
+import bundledAutomationLogJson from "../../data/automation-log.json";
+import bundledMetricsJson from "../../data/metrics.json";
 import { readStoreValue, writeStoreValue } from "./kv-store";
 import type {
   Article,
@@ -18,6 +20,14 @@ const automationLogPath = path.join(dataDir, "automation-log.json");
 const automationStatePath = path.join(dataDir, "automation-state.json");
 const metricsPath = path.join(dataDir, "metrics.json");
 
+// Bundled copies of the repo JSON files. The Worker isolate has no project
+// filesystem, so the fs reads below fail there and these bundled copies are
+// the runtime source of truth on Workers. In local Node dev the fs read runs
+// first, so edits to data/*.json are picked up without a rebuild.
+const bundledArticles = bundledArticlesJson as unknown as Article[];
+const bundledAutomationLog = bundledAutomationLogJson as unknown as AutomationRun[];
+const bundledMetrics = bundledMetricsJson as unknown as BlogMetric[];
+
 export function slugify(value: string) {
   return value
     .toLowerCase()
@@ -34,12 +44,10 @@ export async function getAllArticles(): Promise<Article[]> {
   try {
     const raw = await fs.readFile(articlesPath, "utf8");
     return JSON.parse(raw) as Article[];
-  } catch (error) {
-    const code = (error as NodeJS.ErrnoException).code;
-    if (code !== "ENOENT") {
-      console.error("Failed to read local article store", error);
-    }
-    return seedArticles;
+  } catch {
+    // No project filesystem (e.g. Cloudflare Workers isolate): use the
+    // copy bundled into the worker at build time.
+    return bundledArticles;
   }
 }
 
@@ -56,7 +64,7 @@ export async function getAutomationLog(): Promise<AutomationRun[]> {
     const raw = await fs.readFile(automationLogPath, "utf8");
     return JSON.parse(raw) as AutomationRun[];
   } catch {
-    return [];
+    return bundledAutomationLog;
   }
 }
 
@@ -101,7 +109,7 @@ export async function getMetrics(): Promise<BlogMetric[]> {
     const raw = await fs.readFile(metricsPath, "utf8");
     return JSON.parse(raw) as BlogMetric[];
   } catch {
-    return [];
+    return bundledMetrics;
   }
 }
 

@@ -1,4 +1,11 @@
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
+// Lets the Next.js dev server integrate with the OpenNext Cloudflare
+// adapter so local versions of Cloudflare bindings are available in
+// server code during development. See:
+// https://opennext.js.org/cloudflare/get-started
+initOpenNextCloudflareForDev();
 
 const securityHeaders = [
   {
