@@ -10320,5 +10320,63 @@
         "url": "https://www.amazon.es/s?k=EcoFlow+River+2"
       }
     ]
+  },
+  {
+    "blog": "chollostech",
+    "category": "Guias de compra",
+    "content": [
+      "La fibra llega a casa a toda velocidad y, sin embargo, el WiFi va lento en el sofá, se corta en la habitación y desaparece en la cocina. Antes de culpar a la operadora o de pagar por más megas, mira el aparato que reparte esa conexión: en la mayoría de las casas es el router que instaló la operadora, un modelo básico pensado para costar poco, no para rendir bien. Elegir un router propio es una de las mejoras con más efecto por euro gastado en una casa conectada, pero solo si se elige con criterio.",
+      "Lo primero es entender qué significan WiFi 6, WiFi 6E y WiFi 7, porque son las tres etiquetas que verás en todas las cajas. Son generaciones del estándar WiFi: WiFi 6 es la generación actual y mayoritaria, WiFi 6E es WiFi 6 con una banda extra, y WiFi 7 es la generación más reciente, presente todavía solo en los routers de gama alta. Para una casa normal, WiFi 6 es más que suficiente; WiFi 7 solo compensa si tienes aparatos compatibles y una conexión de fibra muy rápida.",
+      "Las bandas son el otro concepto clave. Un router reparte la señal en 2,4 GHz, 5 GHz y, en los modelos 6E y 7, 6 GHz. La banda de 2,4 GHz llega más lejos y atraviesa mejor las paredes, pero es más lenta y está saturada: ahí viven el microondas, los altavoces inteligentes y los aparatos de los vecinos. La de 5 GHz es mucho más rápida, pero pierde fuerza con cada pared. La de 6 GHz es la más rápida y la menos congestionada, pero solo llega bien a corta distancia y solo la usan los aparatos más nuevos.",
+      "La velocidad que anuncia la caja no es la velocidad que tendrás. Es un máximo teórico, en condiciones de laboratorio, sumando todas las bandas a la vez. En la vida real manda otra cosa: la velocidad de tu fibra contratada. Ningún router te dará más megas de los que tienes contratados; lo que hace un buen router es que esos megas lleguen a cada rincón y a cada aparato sin perderse por el camino. Si tu fibra es de 300 megas, un router de gama alta no te dará 600.",
+      "La cobertura depende más de tu casa que del router. Un piso pequeño y abierto se cubre con un solo router bien colocado. Un piso grande, con pasillos y varias habitaciones, o una casa de dos plantas, ya es otro caso: ahí un solo router, por potente que sea, no llega a todas partes. La solución entonces no es un router más caro, sino una red de malla, con varios puntos que reparten la señal por la casa. Es mejor gastar en cobertura que en velocidad que no se usa.",
+      "Cuenta los aparatos antes de comprar. Un móvil, una tablet, un portátil, la televisión, la consola y una docena de aparatos inteligentes suman rápido treinta o cuarenta dispositivos conectados a la vez. Los routers con WiFi 6 gestionan mejor muchos aparatos a la vez gracias a tecnologías como OFDMA y MU-MIMO, que reparten la señal de forma más ordenada. Si en tu casa hay mucha gente conectada al mismo tiempo, esto importa más que la velocidad máxima de la caja.",
+      "Mira los puertos antes de mirar el diseño. Un router con varios puertos Ethernet te permite conectar por cable la televisión, la consola o el ordenador, y por cable todo va más estable y más rápido que por WiFi. Si tienes un disco duro de red o un ordenador potente, un puerto de 2,5 gigabits es un plus real. El puerto USB sirve para compartir un disco o una impresora en la red de casa, aunque no todos lo aprovechan.",
+      "La seguridad no es un extra, es parte de la compra. Busca un router con WPA3, el estándar de seguridad actual, y cambia la contraseña que trae de fábrica por una propia y larga. Activa las actualizaciones automáticas del firmware: el router es un ordenador que está siempre encendido y conectado a Internet, y las actualizaciones corrigen los agujeros de seguridad que se van descubriendo. Y si el router trae una aplicación para gestionarlo desde el móvil, úsala para ver qué aparatos están conectados.",
+      "¿Merece la pena cambiar el router de la operadora? Depende de lo que te dé problemas. Si el WiFi llega bien a toda la casa y la velocidad es la contratada, no hay nada que cambiar. Si hay habitaciones sin cobertura, cortes en las videollamadas o la velocidad cae por la noche, un router propio suele resolverlo. Ojo con una cosa: algunos routers de operadora van integrados con el teléfono fijo o la televisión, y en ese caso el router nuevo convive con el de la operadora en lugar de sustituirlo. Antes de comprar, comprueba cómo se conecta en tu instalación.",
+      "Los errores más comunes al comprar un router son siempre los mismos. El primero, elegir por la velocidad máxima de la caja en lugar de por la cobertura y el número de aparatos. El segundo, esconder el router dentro de un mueble o detrás de la televisión: el metal y la madera bloquean la señal, y el mejor sitio es un lugar alto y despejado, en el centro de la casa. El tercero, ignorar la banda de 2,4 GHz: si tienes aparatos inteligentes antiguos, solo hablan esa banda. Y el cuarto, comprar pensando en el futuro lejano y pagar por WiFi 7 cuando ningún aparato de casa lo aprovecha todavía.",
+      "Antes de pagar, hazte cinco preguntas: ¿cuántos metros y cuántas plantas tiene mi casa?, ¿cuántos aparatos se conectan a la vez?, ¿qué velocidad tengo contratada?, ¿qué aparatos necesito conectar por cable? y ¿tengo aparatos que solo usen 2,4 GHz? Con esas respuestas, la elección se reduce a dos o tres modelos. Y un consejo final: compra en una tienda con buena política de devolución, porque la única prueba real de un router es usarlo una semana en tu casa, con tus paredes y tus aparatos.",
+      "El router adecuado no es el más caro ni el más nuevo: es el que reparte tu fibra por toda la casa, aguanta todos tus aparatos y se actualiza solo. Si aciertas con eso, el WiFi deja de ser un tema de conversación en casa. Y si el problema persiste después de cambiar el router, entonces sí es momento de hablar con la operadora, porque el fallo ya no está en tu casa."
+    ],
+    "discoverTitle": "Tu WiFi va lento y casi nunca es culpa de la fibra",
+    "editorId": "lucia-ramos",
+    "faqs": [
+      {
+        "question": "¿Merece la pena cambiar el router de la operadora?",
+        "answer": "Sí, cuando hay problemas reales de cobertura o velocidad que el router actual no resuelve. Si el WiFi llega bien a toda la casa, no hace falta. Y ten en cuenta que en algunas instalaciones el router de la operadora también da el teléfono fijo o la televisión, así que el nuevo convive con él en lugar de sustituirlo."
+      },
+      {
+        "question": "¿Necesito WiFi 7 ya?",
+        "answer": "No, para la mayoría de las casas WiFi 6 es suficiente. WiFi 7 solo se nota si tienes aparatos compatibles con WiFi 7 y una conexión de fibra muy rápida. Si vas a comprar un router para varios años y la diferencia de precio es pequeña, puede merecer la pena; si no, WiFi 6 cubre todo lo habitual."
+      }
+    ],
+    "heroImage": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1600&q=82",
+    "metaDescription": "Cómo elegir un router WiFi: qué significan WiFi 6, 6E y 7, qué banda necesitas, cuánta cobertura y qué errores evitar antes de comprar.",
+    "publishedAt": "2026-12-12",
+    "readMinutes": 5,
+    "schemaType": "FAQPage",
+    "seoTitle": "Cómo elegir un router WiFi: guía práctica de WiFi 6 y WiFi 7",
+    "slug": "como-elegir-un-router-wifi-guia-practica-wifi-6-y-wifi-7",
+    "sources": [
+      {
+        "title": "Wi-Fi Alliance",
+        "publisher": "Wi-Fi Alliance",
+        "url": "https://www.wi-fi.org/"
+      },
+      {
+        "title": "Organización de Consumidores y Usuarios",
+        "publisher": "OCU",
+        "url": "https://www.ocu.org/"
+      }
+    ],
+    "status": "published",
+    "summary": "El router que instala la operadora suele ser el eslabón débil del WiFi de casa: esta guía explica cómo elegir uno propio según tu casa, tus aparatos y tu fibra, sin pagar de más.",
+    "tags": [
+      "router",
+      "WiFi",
+      "WiFi 6",
+      "WiFi 7"
+    ],
+    "updatedAt": "2026-12-12"
   }
 ]
