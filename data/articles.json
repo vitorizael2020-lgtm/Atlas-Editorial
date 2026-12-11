@@ -2132,6 +2132,21 @@
           "revisar compatibilidad de apps"
         ],
         "url": "https://www.amazon.es/s?k=Amazfit+Balance"
+      },
+      {
+        "name": "Mibro GS Pro2",
+        "bestFor": "La opción barata con modo pádel",
+        "price": "89,99 €",
+        "store": "Mibro",
+        "pros": [
+          "Precio de 89,99 €, muy por debajo de Garmin y Amazfit",
+          "Modo pádel y análisis de entrenamiento"
+        ],
+        "cons": [
+          "Autonomía no verificada en esta guía",
+          "Marca menos conocida que Garmin o Amazfit"
+        ],
+        "url": "https://www.awin1.com/cread.php?awinmid=131533&awinaffid=2881343"
       }
     ]
   },
@@ -5468,7 +5483,15 @@
       "isNotClickbait": true,
       "hasLocalContext": true,
       "hasAffiliateDisclosure": true
-    }
+    },
+    "affiliates": [
+      {
+        "url": "https://www.awin1.com/cread.php?awinmid=127029&awinaffid=2881343",
+        "note": "Certificado de conformidad para importar o matricular un vehículo.",
+        "label": "Certificado de conformidad COC Online",
+        "store": "COC Online"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -6039,7 +6062,15 @@
       "19a17bc3-95cf-489a-9936-6b85f256fa96"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Guía práctica para viajar por Europa en coche eléctrico: apps para planificar rutas, localizar cargadores, comprobar disponibilidad y gestionar pagos en distintos países."
+    "metaDescription": "Guía práctica para viajar por Europa en coche eléctrico: apps para planificar rutas, localizar cargadores, comprobar disponibilidad y gestionar pagos en distintos países.",
+    "affiliates": [
+      {
+        "url": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=2881343",
+        "note": "eSIM de viaje para tener datos en más de 190 países.",
+        "label": "eSIM de viaje Simbye",
+        "store": "Simbye"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
