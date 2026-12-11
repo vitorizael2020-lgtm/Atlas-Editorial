@@ -220,67 +220,6 @@ function affiliateToPick(item: AffiliateBlock, clickref?: string): ProductPick |
   };
 }
 
-function extractNamedProducts(article: Article) {
-  const text = firstText(article);
-  const patterns = [
-    /\bPOCO\s+[A-Z0-9][A-Z0-9\s+.-]{1,20}/g,
-    /\bRedmi\s+Note\s+[A-Z0-9+\s.-]{1,22}/g,
-    /\biPhone\s+[0-9A-Za-z\s+.-]{1,18}/g,
-    /\bSamsung\s+Galaxy\s+[A-Z0-9\s+.-]{1,22}/g,
-    /\bRTX\s*\d{4}\b/g,
-    /\bSteam\s+Deck\s+OLED\b/gi,
-    /\bASUS\s+ROG\s+Ally\s+X\b/gi,
-    /\bTesla\s+Model\s+[A-Z0-9\s.-]{1,18}/g,
-    /\bXiaomi\s+[A-Z0-9][A-Z0-9\s+.-]{1,24}/g,
-    /\bEleglide\s+[A-Z0-9][A-Z0-9\s+.-]{1,22}/g,
-    /\bENGWE\s+[A-Z0-9][A-Z0-9\s+.-]{1,22}/g,
-    /\bNilox\s+[A-Z0-9][A-Z0-9\s+.-]{1,22}/g,
-    /\bLegend\s+[A-Z0-9][A-Z0-9\s+.-]{1,22}/g,
-  ];
-  const matches = patterns.flatMap((pattern) => text.match(pattern) ?? []);
-  return [...new Set(matches.map((item) => item.replace(/\s+/g, " ").trim()))].slice(0, 5);
-}
-
-function derivedSearches(article: Article) {
-  const text = normalizeText(firstText(article));
-  const named = extractNamedProducts(article);
-  if (named.length) return named;
-
-  if (/bicicleta|e-bike|ebike/.test(text)) {
-    return [
-      "bicicleta electrica urbana",
-      "bicicleta electrica plegable",
-      "bicicleta electrica montana",
-    ];
-  }
-  if (/patinete/.test(text)) {
-    return ["patinete electrico homologado", "patinete electrico urbano", "casco patinete electrico"];
-  }
-  if (/ssd/.test(text)) {
-    return ["SSD externo 1TB", "SSD externo Samsung T7", "SSD externo Sandisk"];
-  }
-  if (/portatil|laptop/.test(text)) {
-    return ["portatil gaming barato", "portatil para teletrabajo", "portatil con 16GB RAM"];
-  }
-  if (/monitor/.test(text)) {
-    return ["monitor 4K teletrabajo", "monitor 27 pulgadas", "monitor USB-C"];
-  }
-  if (/xiaomi|poco|movil|smartphone|iphone|samsung/.test(text)) {
-    return [article.seoTitle.replace(/:.*$/, ""), "movil Xiaomi calidad precio", "smartphone menos de 300 euros"];
-  }
-  if (/cargador/.test(text)) {
-    return ["cargador coche electrico", "cargador portatil coche electrico", "wallbox coche electrico"];
-  }
-  return [article.seoTitle.replace(/:.*$/, "")];
-}
-
-// A product query mentions Xiaomi's own brand family when it contains
-// "xiaomi", "poco" or "redmi". For those, mi.com (via Awin) is a better
-// first-pick than a generic Amazon search.
-function isXiaomiFamilyQuery(query: string) {
-  return /\b(xiaomi|poco|redmi)\b/i.test(query);
-}
-
 export function buildBuyingOptions(article: Article): ProductPick[] {
   const clickref = `${article.blog}-${article.slug}`.slice(0, 80);
   const existing = normalizeProductPicks(article.productPicks, clickref);
@@ -291,36 +230,9 @@ export function buildBuyingOptions(article: Article): ProductPick[] {
     .filter((pick): pick is ProductPick => Boolean(pick));
   if (affiliatePicks.length) return affiliatePicks.slice(0, 4);
 
-  if (!hasPurchaseIntent(article)) return [];
-
-  return derivedSearches(article)
-    .slice(0, 4)
-    .map((query, index) => {
-      const xiaomiFirst = index === 0 && isXiaomiFamilyQuery(query);
-      const store = xiaomiFirst ? "Xiaomi Espana" : "Amazon Espana";
-      const url = xiaomiFirst
-        ? xiaomiSearchUrl(query, clickref)
-        : amazonSearchUrl(query);
-      const pros = xiaomiFirst
-        ? ["Precio oficial Xiaomi con garantia del fabricante"]
-        : ["Permite comparar disponibilidad y vendedores"];
-      const cons = xiaomiFirst
-        ? ["Stock y descuentos pueden variar segun campana"]
-        : ["Revisar garantia, envio y vendedor antes de comprar"];
-      return {
-        name: humanizeProductName(query),
-        bestFor:
-          index === 0
-            ? xiaomiFirst
-              ? "tienda oficial para verificar precio y stock"
-              : "punto de partida para revisar precio actual"
-            : "alternativa para comparar antes de decidir",
-        price: "Consultar precio",
-        store,
-        pros,
-        cons,
-        url,
-        image: undefined,
-      };
-    });
+  // Sem picks curados nem afiliados monetizáveis, não mostrar nada: o
+  // fallback de pesquisas derivadas inventava "recomendações" sem nexo com
+  // o artigo (ex.: pesquisas de portáteis num artigo de V2L). O bloco de
+  // compra só aparece quando há links reais — ver checklist de revisão.
+  return [];
 }
