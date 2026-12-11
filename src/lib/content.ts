@@ -4,7 +4,7 @@ export const siteConfig = {
   name: "La Mejor Eleccion",
   description:
     "Guias claras para comprar tecnologia, usar IA y entender el coche electrico en Espana.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lamejoreleccion.es",
   locale: "es_ES",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "contacto@lamejoreleccion.es",
 };
