@@ -615,7 +615,57 @@
     "publishedAt": "2026-03-15",
     "readMinutes": 5,
     "discoverTitle": "La cuenta sencilla para saber si un electrico te ahorra dinero",
-    "metaDescription": "Calcula cuánto cuesta cargar un coche eléctrico en casa con kWh, consumo y kilómetros, y compáralo con la gasolina antes de decidir."
+    "metaDescription": "Calcula cuánto cuesta cargar un coche eléctrico en casa con kWh, consumo y kilómetros, y compáralo con la gasolina antes de decidir.",
+    "productPicks": [
+      {
+        "name": "Wallbox Pulsar Plus",
+        "bestFor": "El wallbox más vendido en España para cargar en casa",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Uno de los wallbox más vendidos en España",
+          "App para programar la carga en horas baratas",
+          "Diseño compacto para garaje"
+        ],
+        "cons": [
+          "Necesita instalación por un electricista",
+          "Revisar la potencia contratada antes de comprar"
+        ],
+        "url": "https://www.amazon.es/s?k=Wallbox+Pulsar+Plus"
+      },
+      {
+        "name": "V2C Trydan",
+        "bestFor": "Wallbox español con control de potencia",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Marca española",
+          "Control de potencia para adaptarse a la casa",
+          "App propia para programar cargas"
+        ],
+        "cons": [
+          "Precio por encima de los modelos básicos",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=V2C+Trydan"
+      },
+      {
+        "name": "Cable de carga Tipo 2 32A Duosida 5 m",
+        "bestFor": "El cable para cargar en cualquier punto AC",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Cable Tipo 2, el estándar en Europa",
+          "32 A para aprovechar la carga en alterna",
+          "Imprescindible si cargas fuera de casa"
+        ],
+        "cons": [
+          "Revisar la longitud que necesitas",
+          "Ocupa espacio en el maletero"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+de+carga+Tipo+2+32A+Duosida+5m"
+      }
+    ]
   },
   {
     "blog": "chollostech",
@@ -1026,7 +1076,57 @@
       "isNotClickbait": true,
       "isNotBoring": true
     },
-    "discoverTitle": "Los cargadores eléctricos cada vez más baratos: lo que nadie te cuenta antes de instalar uno"
+    "discoverTitle": "Los cargadores eléctricos cada vez más baratos: lo que nadie te cuenta antes de instalar uno",
+    "productPicks": [
+      {
+        "name": "Wallbox Copper SB",
+        "bestFor": "Wallbox con toma Tipo 2 para varios coches",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Toma Tipo 2 universal, sin cable fijo",
+          "Sirve para coches con cable propio",
+          "Marca española muy extendida"
+        ],
+        "cons": [
+          "Necesitas tu propio cable Tipo 2",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=Wallbox+Copper+SB"
+      },
+      {
+        "name": "Easee Home",
+        "bestFor": "Wallbox compacto con balanceo de carga",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Muy compacto y discreto",
+          "Balanceo de carga entre varios puntos",
+          "App para controlar la carga"
+        ],
+        "cons": [
+          "Precio por encima de la media",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=Easee+Home"
+      },
+      {
+        "name": "Zaptec Go",
+        "bestFor": "Wallbox nórdico pensado para comunidades",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Balanceo de carga entre vecinos",
+          "Diseño pequeño y robusto",
+          "Buena opción para garajes comunitarios"
+        ],
+        "cons": [
+          "Menos conocido en España que Wallbox",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=Zaptec+Go"
+      }
+    ]
   },
   {
     "blog": "ia-facil",
@@ -4986,7 +5086,57 @@
       "9c80c595-0ada-4517-bc52-81cb4fd52b51"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Guía práctica y actualizada sobre la normativa para instalar un cargador de coche eléctrico en un garaje comunitario en España, con pasos, derechos, trámites y consejos útiles."
+    "metaDescription": "Guía práctica y actualizada sobre la normativa para instalar un cargador de coche eléctrico en un garaje comunitario en España, con pasos, derechos, trámites y consejos útiles.",
+    "productPicks": [
+      {
+        "name": "Wallbox Pulsar Max",
+        "bestFor": "Wallbox con gestión de potencia para garajes compartidos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Gestión de potencia para varias plazas",
+          "App para programar y controlar la carga",
+          "Marca española con soporte local"
+        ],
+        "cons": [
+          "Instalación profesional necesaria",
+          "Conviene revisar la normativa de la comunidad"
+        ],
+        "url": "https://www.amazon.es/s?k=Wallbox+Pulsar+Max"
+      },
+      {
+        "name": "Ohme Home Pro",
+        "bestFor": "Wallbox que carga en las horas más baratas",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Programa la carga en las horas más baratas",
+          "Cable integrado Tipo 2",
+          "Pensado para uso diario en casa"
+        ],
+        "cons": [
+          "Instalación profesional necesaria",
+          "Revisar la compatibilidad con tu tarifa"
+        ],
+        "url": "https://www.amazon.es/s?k=Ohme+Home+Pro"
+      },
+      {
+        "name": "Cable de carga Tipo 2 32A 7 metros",
+        "bestFor": "Cable largo para plazas alejadas del punto",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "7 metros llegan a plazas alejadas",
+          "32 A para carga en alterna",
+          "Tipo 2, el estándar europeo"
+        ],
+        "cons": [
+          "Más pesado y voluminoso que uno corto",
+          "Revisar que la longitud te conviene"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+de+carga+Tipo+2+32A+7+metros"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5081,7 +5231,57 @@
       "isNotClickbait": true,
       "hasLocalContext": true,
       "hasAffiliateDisclosure": true
-    }
+    },
+    "productPicks": [
+      {
+        "name": "Policharger IN-TC",
+        "bestFor": "Wallbox español para cargar en casa",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Marca española",
+          "App para programar la carga",
+          "Opción habitual en instalaciones domésticas"
+        ],
+        "cons": [
+          "Instalación profesional necesaria",
+          "Revisar la potencia contratada"
+        ],
+        "url": "https://www.amazon.es/s?k=Policharger+IN-TC"
+      },
+      {
+        "name": "EVBox Elvi",
+        "bestFor": "Wallbox con cable fijo y diseño sencillo",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Cable Tipo 2 integrado",
+          "Marca europea con amplia presencia",
+          "App para controlar la carga"
+        ],
+        "cons": [
+          "Precio por encima de los modelos básicos",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=EVBox+Elvi"
+      },
+      {
+        "name": "Cargador portátil Tipo 2 32A Morec",
+        "bestFor": "Cargar donde no hay wallbox",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Te permite cargar donde no hay wallbox",
+          "Útil en segundas viviendas y viajes",
+          "Sin instalación fija"
+        ],
+        "cons": [
+          "Carga más lenta que un wallbox",
+          "Revisar que la toma aguante la intensidad"
+        ],
+        "url": "https://www.amazon.es/s?k=Cargador+portatil+Tipo+2+32A+Morec"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5394,7 +5594,57 @@
       "isNotClickbait": true,
       "hasLocalContext": true,
       "hasAffiliateDisclosure": true
-    }
+    },
+    "productPicks": [
+      {
+        "name": "OBDLink MX+",
+        "bestFor": "Medir la salud de la batería con el móvil",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Compatible con apps como Scan My Tesla",
+          "Conexión Bluetooth con el móvil",
+          "Sirve para leer datos reales de la batería"
+        ],
+        "cons": [
+          "Precio por encima de los adaptadores básicos",
+          "Revisar la compatibilidad con tu modelo"
+        ],
+        "url": "https://www.amazon.es/s?k=OBDLink+MX%2B"
+      },
+      {
+        "name": "Vgate iCar Pro 2S",
+        "bestFor": "El adaptador barato para leer datos del coche",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Bluetooth de bajo consumo",
+          "Compatible con las principales apps OBD",
+          "Buena opción para empezar a medir"
+        ],
+        "cons": [
+          "Menos rápido que los adaptadores premium",
+          "Revisar la compatibilidad con tu app"
+        ],
+        "url": "https://www.amazon.es/s?k=Vgate+iCar+Pro+2S"
+      },
+      {
+        "name": "Cable adaptador OBD2 para Tesla Model 3 y Model Y",
+        "bestFor": "Conectar el escáner al puerto de diagnóstico de Tesla",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Imprescindible para leer datos en Model 3 y Model Y",
+          "Instalación sencilla en el puerto de la consola",
+          "Compatible con los adaptadores OBD habituales"
+        ],
+        "cons": [
+          "Solo sirve para Tesla Model 3 y Model Y",
+          "Hay que revisar el año de tu coche"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+adaptador+OBD2+Tesla+Model+3+Model+Y"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5561,7 +5811,57 @@
       "44dd72f9-44c3-4d4a-ab8d-3fcc9fbcb3ee"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Guía actualizada de la red de Supercargadores Tesla en España: mapa, cómo usarlos, qué tener en cuenta y cómo orientarte con sus precios."
+    "metaDescription": "Guía actualizada de la red de Supercargadores Tesla en España: mapa, cómo usarlos, qué tener en cuenta y cómo orientarte con sus precios.",
+    "productPicks": [
+      {
+        "name": "Adaptador CCS Combo 2 para Tesla",
+        "bestFor": "Usar Supercargadores V3 con Tesla antiguos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Permite cargar en Supercargadores V3",
+          "Accesorio oficial de Tesla",
+          "Para Model S y Model X sin CCS de serie"
+        ],
+        "cons": [
+          "Solo sirve para Tesla sin CCS",
+          "Revisar la compatibilidad con tu modelo"
+        ],
+        "url": "https://www.amazon.es/s?k=Adaptador+CCS+Combo+2+Tesla"
+      },
+      {
+        "name": "Cable de carga Tipo 2 32A 5 metros",
+        "bestFor": "Cargar en destino y en puntos AC",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Tipo 2, el estándar europeo",
+          "Útil en cargadores de destino y hoteles",
+          "32 A para carga en alterna"
+        ],
+        "cons": [
+          "Ocupa espacio en el maletero",
+          "Revisar la longitud que necesitas"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+de+carga+Tipo+2+32A+5+metros"
+      },
+      {
+        "name": "Soporte de pared para cable de carga",
+        "bestFor": "Tener el cable recogido en el garaje",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "El cable no queda por el suelo",
+          "Fácil de instalar en la pared",
+          "Sirve para cualquier cable Tipo 2"
+        ],
+        "cons": [
+          "Revisar las medidas antes de comprar",
+          "No incluye el cable"
+        ],
+        "url": "https://www.amazon.es/s?k=Soporte+pared+cable+carga+coche+electrico"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5698,7 +5998,57 @@
       "2cac8045-aa5a-4b45-8e40-e40f6863c170"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Guía práctica sobre la nueva normativa de patinetes eléctricos en 2026 en España y claves para elegir un modelo adecuado sin caer en errores comunes."
+    "metaDescription": "Guía práctica sobre la nueva normativa de patinetes eléctricos en 2026 en España y claves para elegir un modelo adecuado sin caer en errores comunes.",
+    "productPicks": [
+      {
+        "name": "Xiaomi Electric Scooter 4",
+        "bestFor": "El patinete superventas para la ciudad",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Uno de los patinetes más vendidos en España",
+          "Plegable y fácil de guardar",
+          "Buena opción para desplazamientos diarios"
+        ],
+        "cons": [
+          "La autonomía real baja con el uso urbano",
+          "Revisar la normativa de tu ciudad"
+        ],
+        "url": "https://www.amazon.es/s?k=Xiaomi+Electric+Scooter+4"
+      },
+      {
+        "name": "Xiaomi Electric Scooter 4 Pro",
+        "bestFor": "Más autonomía y mejores frenos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Versión con más autonomía del Scooter 4",
+          "Freno de disco",
+          "Pantalla para ver velocidad y batería"
+        ],
+        "cons": [
+          "Pesa más que el modelo básico",
+          "Precio por encima del Scooter 4"
+        ],
+        "url": "https://www.amazon.es/s?k=Xiaomi+Electric+Scooter+4+Pro"
+      },
+      {
+        "name": "Segway Ninebot KickScooter Max G2",
+        "bestFor": "El más cómodo para trayectos largos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Suspensión delantera y trasera",
+          "Autonomía amplia para uso diario",
+          "Marca muy extendida en patinetes"
+        ],
+        "cons": [
+          "Es de los más pesados de su gama",
+          "Precio por encima de los Xiaomi básicos"
+        ],
+        "url": "https://www.amazon.es/s?k=Segway+Ninebot+KickScooter+Max+G2"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5768,7 +6118,57 @@
       "31874b33-08ec-4c9f-8e92-ffbdc3b472e8"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Comparamos híbrido enchufable y coche 100% eléctrico en uso real, costes, recarga, ayudas y limitaciones en España para ayudarte a decidir."
+    "metaDescription": "Comparamos híbrido enchufable y coche 100% eléctrico en uso real, costes, recarga, ayudas y limitaciones en España para ayudarte a decidir.",
+    "productPicks": [
+      {
+        "name": "Schneider Electric EVlink Home",
+        "bestFor": "Wallbox de marca eléctrica de siempre",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Marca de material eléctrico muy conocida",
+          "Diseño sencillo para garaje",
+          "App para programar la carga"
+        ],
+        "cons": [
+          "Instalación profesional necesaria",
+          "Revisar la potencia contratada"
+        ],
+        "url": "https://www.amazon.es/s?k=Schneider+Electric+EVlink+Home"
+      },
+      {
+        "name": "ABL eMH1",
+        "bestFor": "Wallbox sencillo y robusto",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Marca alemana especializada en carga",
+          "Diseño robusto sin complicaciones",
+          "Buena opción si buscas algo básico"
+        ],
+        "cons": [
+          "Sin app avanzada en el modelo básico",
+          "Instalación profesional necesaria"
+        ],
+        "url": "https://www.amazon.es/s?k=ABL+eMH1"
+      },
+      {
+        "name": "Cargador portátil Tipo 2 16A Feyree",
+        "bestFor": "Cargar en casa sin instalar nada",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "No necesita instalación fija",
+          "Se enchufa a una toma doméstica",
+          "Buen complemento si aún no tienes wallbox"
+        ],
+        "cons": [
+          "Carga lenta, pensada para la noche",
+          "Revisar que la toma aguante la intensidad"
+        ],
+        "url": "https://www.amazon.es/s?k=Cargador+portatil+Tipo+2+16A+Feyree"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -5912,7 +6312,56 @@
       "9b30761d-8af7-4ed8-a810-53ccdfab89f5"
     ],
     "automationRunId": "retro-script",
-    "metaDescription": "Guía práctica para encontrar carga gratuita para coche eléctrico en España en supermercados y hoteles, con consejos para ahorrar, planificar rutas y evitar sorpresas."
+    "metaDescription": "Guía práctica para encontrar carga gratuita para coche eléctrico en España en supermercados y hoteles, con consejos para ahorrar, planificar rutas y evitar sorpresas.",
+    "productPicks": [
+      {
+        "name": "Cable de carga Tipo 2 32A BESEN",
+        "bestFor": "El cable que te piden muchos puntos gratuitos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Tipo 2, el conector estándar en Europa",
+          "Imprescindible en puntos AC sin cable",
+          "32 A para cargar a la máxima velocidad en alterna"
+        ],
+        "cons": [
+          "Ocupa espacio en el maletero",
+          "Revisar la longitud que necesitas"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+de+carga+Tipo+2+32A+BESEN"
+      },
+      {
+        "name": "Bolsa de transporte para cable de carga",
+        "bestFor": "Llevar el cable siempre en el maletero",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Mantiene el cable ordenado y limpio",
+          "Cabe en cualquier maletero",
+          "Práctica y barata"
+        ],
+        "cons": [
+          "Revisar las medidas con tu cable",
+          "No incluye el cable"
+        ],
+        "url": "https://www.amazon.es/s?k=Bolsa+transporte+cable+carga+coche+electrico"
+      },
+      {
+        "name": "Adaptador Tipo 1 a Tipo 2",
+        "bestFor": "Cargar coches antiguos con conector Tipo 1",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Permite usar puntos Tipo 2 con coches Tipo 1",
+          "Útil para modelos japoneses más antiguos"
+        ],
+        "cons": [
+          "Solo sirve si tu coche tiene Tipo 1",
+          "Revisar la intensidad máxima admitida"
+        ],
+        "url": "https://www.amazon.es/s?k=Adaptador+Tipo+1+a+Tipo+2+coche+electrico"
+      }
+    ]
   },
   {
     "blog": "coche-electrico",
@@ -9820,6 +10269,56 @@
       "coche eléctrico",
       "España"
     ],
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-11",
+    "productPicks": [
+      {
+        "name": "Adaptador V2L para Hyundai Ioniq 5 y Kia EV6",
+        "bestFor": "Sacar energía del coche para aparatos externos",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Enchufes normales a partir de la batería del coche",
+          "Ideal para camping y cortes de luz",
+          "Accesorio pensado para estos modelos"
+        ],
+        "cons": [
+          "Solo sirve para modelos con V2L",
+          "La energía disponible depende de la carga"
+        ],
+        "url": "https://www.amazon.es/s?k=Adaptador+V2L+Hyundai+Ioniq+5+Kia+EV6"
+      },
+      {
+        "name": "Cable adaptador V2L Tipo 2 a Schuko",
+        "bestFor": "V2L genérico para coches compatibles",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Permite usar la batería del coche como enchufe",
+          "Útil en camping y en casa",
+          "Sin instalación"
+        ],
+        "cons": [
+          "Solo funciona en coches con V2L activado",
+          "Revisar la compatibilidad con tu modelo"
+        ],
+        "url": "https://www.amazon.es/s?k=Cable+adaptador+V2L+Tipo+2+Schuko"
+      },
+      {
+        "name": "EcoFlow River 2",
+        "bestFor": "Batería portátil para camping y apagones",
+        "price": "Consultar precio",
+        "store": "Amazon España",
+        "pros": [
+          "Batería portátil para nevera, portátil y luces",
+          "Se carga en casa y se lleva a cualquier parte",
+          "Marca muy conocida en baterías portátiles"
+        ],
+        "cons": [
+          "Capacidad limitada para aparatos grandes",
+          "Pesa para llevarla a mano"
+        ],
+        "url": "https://www.amazon.es/s?k=EcoFlow+River+2"
+      }
+    ]
   }
 ]
