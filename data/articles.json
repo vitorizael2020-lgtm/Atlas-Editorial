@@ -51,7 +51,7 @@
     "publishedAt": "2026-04-07",
     "readMinutes": 5,
     "discoverTitle": "El coche electrico barato empieza a tener sentido en Espana",
-    "metaDescription": "Guia para entender que mirar en coches electricos baratos: autonomia real, carga, ayudas, ciudad y coste total."
+    "metaDescription": "Guía para elegir un coche eléctrico barato en España por menos de 25.000 euros: autonomía real, carga en casa, ayudas MOVES y coste total."
   },
   {
     "blog": "ia-facil",
@@ -111,7 +111,7 @@
     "readMinutes": 4,
     "reviewStatus": "approved",
     "automationRunId": "run-history-seed",
-    "metaDescription": "Que significa para editores y lectores en Espana que Google limite webs con contenido de IA pobre, repetitivo o sin valor propio.",
+    "metaDescription": "Qué significa para editores y lectores en España que Google limite las webs con contenido de IA pobre, repetitivo o sin valor propio, y cómo evitarlo.",
     "reviewScore": 84,
     "qualityChecklist": {
       "hasSources": true,
@@ -120,7 +120,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Google ya castiga las webs con contenido de IA sin valor: cómo saber si la tuya está en riesgo"
   },
   {
     "blog": "ia-facil",
@@ -180,7 +181,7 @@
     "readMinutes": 4,
     "reviewStatus": "approved",
     "automationRunId": "run-history-seed",
-    "metaDescription": "Guia practica para entender que puedes hacer con ChatGPT sin cuenta, que limites conviene revisar y cuando merece iniciar sesion.",
+    "metaDescription": "Descubre qué puedes hacer con ChatGPT sin cuenta, qué límites conviene revisar y cuándo merece la pena iniciar sesión para sacarle más partido.",
     "reviewScore": 84,
     "qualityChecklist": {
       "hasSources": true,
@@ -189,7 +190,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "ChatGPT sin cuenta y gratis: lo que puedes hacer y lo que te vas a perder"
   },
   {
     "blog": "chollostech",
@@ -259,7 +261,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "PS5 ahora o PS5 Pro después: la respuesta que te ahorra meses de espera"
   },
   {
     "blog": "chollostech",
@@ -317,7 +320,7 @@
     "publishedAt": "2026-03-19",
     "readMinutes": 5,
     "discoverTitle": "La trampa de los portatiles gaming baratos no esta en la grafica",
-    "metaDescription": "Checklist para comprar portatil gaming barato en Espana: GPU, potencia real, pantalla, refrigeracion, RAM y ofertas."
+    "metaDescription": "Checklist para comprar un portátil gaming barato con RTX en España: GPU, potencia real, pantalla, refrigeración, RAM y ofertas que merecen la pena."
   },
   {
     "blog": "chollostech",
@@ -387,7 +390,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Los Sony WH-1000XM5, en su precio mínimo histórico: así sabes si la oferta merece la pena"
   },
   {
     "blog": "ia-facil",
@@ -441,7 +445,7 @@
     "publishedAt": "2026-03-18",
     "readMinutes": 5,
     "discoverTitle": "Cinco usos de IA que ahorran horas si estas estudiando",
-    "metaDescription": "Guia practica en espanol para usar IA gratis al estudiar: resumenes, mapas, tests, explicaciones y plan semanal."
+    "metaDescription": "Guía práctica en español para estudiar gratis con IA en 2026: resúmenes, mapas mentales, tests, explicaciones y un plan semanal de repaso."
   },
   {
     "blog": "coche-electrico",
@@ -510,7 +514,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Tesla baja el precio del Model Y en Europa: cuánto te ahorras de verdad en España"
   },
   {
     "blog": "coche-electrico",
@@ -560,7 +565,7 @@
     "publishedAt": "2026-03-15",
     "readMinutes": 5,
     "discoverTitle": "La cuenta sencilla para saber si un electrico te ahorra dinero",
-    "metaDescription": "Calcula el coste de cargar un coche electrico en casa y comparalo con gasolina usando kWh, consumo y kilometros."
+    "metaDescription": "Calcula cuánto cuesta cargar un coche eléctrico en casa con kWh, consumo y kilómetros, y compáralo con la gasolina antes de decidir."
   },
   {
     "blog": "chollostech",
@@ -759,7 +764,7 @@
     "publishedAt": "2026-03-12",
     "readMinutes": 5,
     "discoverTitle": "Tu movil Android ya puede hacer mas cosas con IA: por donde empezar",
-    "metaDescription": "Usos practicos de Gemini y asistentes IA en Android: resumenes, busquedas, calendario, notas y productividad diaria."
+    "metaDescription": "Usos prácticos de Gemini y los asistentes de IA en Android: resúmenes, búsquedas, calendario, notas y productividad diaria en tu móvil."
   },
   {
     "blog": "chollostech",
@@ -829,7 +834,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "El Galaxy S24 baja de precio por primera vez: cuándo merece la pena comprarlo"
   },
   {
     "blog": "chollostech",
@@ -890,7 +896,7 @@
     "readMinutes": 5,
     "reviewStatus": "approved",
     "automationRunId": "run-history-seed",
-    "metaDescription": "Guia para elegir un SSD NVMe barato para portatil gaming: compatibilidad, capacidad, velocidad real, temperatura y precio por GB.",
+    "metaDescription": "Guía para elegir un SSD NVMe barato para tu portátil gaming: compatibilidad, capacidad, velocidad real, temperatura y precio por GB antes de comprar.",
     "reviewScore": 84,
     "qualityChecklist": {
       "hasSources": true,
@@ -899,7 +905,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Tu portátil gaming se queda sin espacio: el SSD barato que lo resucita sin gastarte una fortuna"
   },
   {
     "blog": "coche-electrico",
@@ -968,7 +975,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Los cargadores eléctricos cada vez más baratos: lo que nadie te cuenta antes de instalar uno"
   },
   {
     "blog": "ia-facil",
@@ -1038,7 +1046,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "Midjourney ya mantiene el mismo personaje en todas tus imágenes: así se usa el nuevo comando"
   },
   {
     "blog": "coche-electrico",
@@ -1108,7 +1117,8 @@
       "isUseful": true,
       "isNotClickbait": true,
       "isNotBoring": true
-    }
+    },
+    "discoverTitle": "El Dacia Spring baja de los 12.000 euros con las ayudas: ¿merece la pena como primer eléctrico?"
   },
   {
     "blog": "chollostech",
