@@ -1,5 +1,5 @@
 import type { AffiliateBlock } from "@/lib/types";
-import { withAmazonAssociateTag } from "@/lib/affiliate-links";
+import { isMonetizableUrl, withAmazonAssociateTag } from "@/lib/affiliate-links";
 import { TrackedLink } from "@/components/TrackedLink";
 
 function publicNote(note?: string) {
@@ -17,9 +17,13 @@ export function AffiliateBox({
   blog?: string;
   articleSlug?: string;
 }) {
-  if (!items.length) return null;
+  // Only show links we can actually earn from. PcComponentes was rejected on
+  // Awin, so its links must not appear under a "we may receive a commission"
+  // heading. Same rule as buildBuyingOptions (see isMonetizableUrl).
+  const monetizableItems = items.filter((item) => isMonetizableUrl(item.url));
+  if (!monetizableItems.length) return null;
 
-  const hasAmazonLink = items.some((item) =>
+  const hasAmazonLink = monetizableItems.some((item) =>
     `${item.store} ${item.url}`.toLowerCase().includes("amazon"),
   );
 
@@ -44,7 +48,7 @@ export function AffiliateBox({
         </p>
       ) : null}
       <div className="grid gap-3">
-        {items.map((item) => {
+        {monetizableItems.map((item) => {
           const note = publicNote(item.note);
           const href = withAmazonAssociateTag(item.url);
 
