@@ -323,36 +323,36 @@
     "metaDescription": "Checklist para comprar un portátil gaming barato con RTX en España: GPU, potencia real, pantalla, refrigeración, RAM y ofertas que merecen la pena.",
     "productPicks": [
       {
-        "name": "Acer Nitro V 15 RTX 4050",
-        "bestFor": "RTX 4050 con buen precio",
-        "price": "Consultar precio",
+        "name": "Acer Nitro V 15 RTX 5050",
+        "bestFor": "RTX 5050 barata para empezar a jugar",
+        "price": "874,07 €",
         "store": "Amazon España",
         "pros": [
-          "RTX 4050 con buen margen",
-          "pantalla 144 Hz",
-          "buena relación precio-rendimiento"
+          "gráfica RTX 5050 de generación reciente",
+          "precio contenido para su potencia",
+          "formato de 15 pulgadas para jugar y trabajar"
         ],
         "cons": [
-          "refrigeración ruidosa en carga",
-          "autonomía corta"
+          "revisar si la configuración incluye sistema operativo",
+          "autonomía limitada jugando sin enchufe"
         ],
-        "url": "https://www.amazon.es/s?k=Acer+Nitro+V+15+RTX+4050"
+        "url": "https://www.amazon.es/s?k=Acer+Nitro+V+15+RTX+5050"
       },
       {
-        "name": "MSI Katana 15 RTX 4060",
-        "bestFor": "RTX 4060 para juegos exigentes",
+        "name": "MSI Katana 15 HX RTX 5060",
+        "bestFor": "RTX 5060 para juegos exigentes sin ir a la gama alta",
         "price": "Consultar precio",
         "store": "Amazon España",
         "pros": [
-          "RTX 4060 potente",
-          "pantalla 144 Hz",
-          "teclado cómodo"
+          "gráfica RTX 5060 de generación reciente",
+          "línea Katana orientada a precio-rendimiento",
+          "formato de 15 pulgadas para jugar y trabajar"
         ],
         "cons": [
-          "se calienta con carga sostenida",
-          "acabados de plástico"
+          "revisar CPU, RAM y SSD de la configuración exacta",
+          "autonomía limitada jugando sin enchufe"
         ],
-        "url": "https://www.amazon.es/s?k=MSI+Katana+15+RTX+4060"
+        "url": "https://www.amazon.es/s?k=MSI+Katana+15+HX+RTX+5060"
       },
       {
         "name": "ASUS TUF Gaming F15 RTX 4050",
@@ -1355,52 +1355,52 @@
     "metaDescription": "Guía en español de España para elegir portátiles gaming baratos en 2026: claves, comparativa práctica, consejos de compra y preguntas frecuentes para no pagar de más.",
     "productPicks": [
       {
-        "name": "Lenovo LOQ 15 RTX 4050",
-        "bestFor": "Equilibrio entre rendimiento y refrigeración",
+        "name": "Lenovo LOQ 15 RTX 5050",
+        "bestFor": "RTX 5050 con buena refrigeración por su precio",
         "price": "Consultar precio",
         "store": "Amazon España",
         "pros": [
-          "RTX 4050 con buen margen térmico",
-          "pantalla 144 Hz",
-          "posibilidad de ampliar RAM y SSD"
+          "gráfica RTX 5050 de generación reciente",
+          "buen sistema de refrigeración para su gama",
+          "pantalla de 15 pulgadas para jugar y trabajar"
         ],
         "cons": [
-          "peso y cargador voluminosos",
-          "autonomía corta fuera del enchufe"
+          "revisar CPU, RAM, SSD y sistema operativo de la configuración exacta",
+          "autonomía limitada jugando sin enchufe"
         ],
-        "url": "https://www.amazon.es/s?k=Lenovo+LOQ+15+RTX+4050"
+        "url": "https://www.amazon.es/s?k=Lenovo+LOQ+15+RTX+5050"
       },
       {
-        "name": "HP Victus 15 RTX 4050",
-        "bestFor": "El más barato para entrar en gaming",
-        "price": "Consultar precio",
+        "name": "HP Victus 15 RTX 5050",
+        "bestFor": "La puerta de entrada a la RTX 5050",
+        "price": "1.089,00 €",
         "store": "Amazon España",
         "pros": [
-          "precio contenido",
-          "pantalla Full HD 144 Hz",
-          "buena disponibilidad en España"
+          "gráfica RTX 5050 de generación reciente",
+          "línea Victus orientada a precio-rendimiento",
+          "formato de 15 pulgadas para jugar y trabajar"
         ],
         "cons": [
-          "refrigeración justa en carga",
-          "acabados sencillos"
+          "revisar CPU, RAM, SSD y sistema operativo de la configuración exacta",
+          "autonomía limitada jugando sin enchufe"
         ],
-        "url": "https://www.amazon.es/s?k=HP+Victus+15+RTX+4050"
+        "url": "https://www.amazon.es/s?k=HP+Victus+15+RTX+5050"
       },
       {
-        "name": "ASUS TUF Gaming A15 RTX 4050",
-        "bestFor": "Resistencia y buena pantalla para jugar",
-        "price": "Consultar precio",
+        "name": "ASUS TUF Gaming A16 RTX 5060",
+        "bestFor": "Resistencia y gráfica reciente para jugar",
+        "price": "1.499,99 €",
         "store": "Amazon España",
         "pros": [
-          "chasis robusto de grado militar",
-          "pantalla 144 Hz",
-          "buena refrigeración"
+          "chasis TUF pensado para uso intensivo",
+          "RTX 5060 de generación reciente",
+          "pantalla grande de 16 pulgadas"
         ],
         "cons": [
-          "algo pesado",
-          "autonomía limitada"
+          "puede alejarse del presupuesto más barato",
+          "revisar CPU, RAM, SSD y sistema operativo de la configuración exacta"
         ],
-        "url": "https://www.amazon.es/s?k=ASUS+TUF+Gaming+A15+RTX+4050"
+        "url": "https://www.amazon.es/s?k=ASUS+TUF+Gaming+A16+RTX+5060"
       }
     ]
   },
@@ -2052,36 +2052,36 @@
     "metaDescription": "Comparamos robot aspirador de calidad precio de Cecotec, Roborock y Xiaomi con enfoque práctico, qué mirar antes de comprar y qué perfil encaja mejor con cada marca.",
     "productPicks": [
       {
-        "name": "Cecotec Conga 2290 Ultra Home",
+        "name": "Cecotec Conga 2499 Ultra X-Treme",
         "bestFor": "La puerta de entrada más barata",
-        "price": "Consultar precio",
+        "price": "165,71 €",
         "store": "Amazon España",
         "pros": [
-          "precio muy contenido",
+          "gama Conga accesible",
           "soporte y recambios en España",
-          "app en castellano"
+          "control desde la app"
         ],
         "cons": [
-          "navegación más básica",
-          "hay que vaciar el depósito a mano"
+          "funciones más básicas que los modelos superiores",
+          "revisar qué accesorios incluye la versión exacta"
         ],
-        "url": "https://www.amazon.es/s?k=Cecotec+Conga+2290+Ultra+Home"
+        "url": "https://www.amazon.es/s?k=Cecotec+Conga+2499+Ultra+X-Treme"
       },
       {
-        "name": "Roborock Qrevo S",
+        "name": "Roborock Qrevo 2 Pro",
         "bestFor": "El equilibrio entre autonomía y navegación",
-        "price": "Consultar precio",
+        "price": "299,00 €",
         "store": "Amazon España",
         "pros": [
           "navegación láser precisa",
-          "base con vaciado automático",
+          "base multifunción para aspirar y fregar",
           "app muy completa"
         ],
         "cons": [
-          "precio por encima de la entrada",
+          "precio por encima de la gama de entrada",
           "consumibles con coste"
         ],
-        "url": "https://www.amazon.es/s?k=Roborock+Qrevo+S"
+        "url": "https://www.amazon.es/s?k=Roborock+Qrevo+2+Pro"
       },
       {
         "name": "Xiaomi Robot Vacuum X20+",
@@ -2202,20 +2202,20 @@
         "url": "https://www.amazon.es/s?k=Garmin+Forerunner+255"
       },
       {
-        "name": "Amazfit GTR 4",
+        "name": "Amazfit Active 2",
         "bestFor": "Batería y funciones por menos dinero",
-        "price": "Consultar precio",
+        "price": "109,70 €",
         "store": "Amazon España",
         "pros": [
-          "autonomía de hasta 14 días",
+          "autonomía amplia para un reloj con pantalla AMOLED",
           "pantalla AMOLED",
           "precio contenido"
         ],
         "cons": [
-          "métricas menos profundas que Garmin",
-          "ecosistema más limitado"
+          "pantalla más pequeña que la de los modelos superiores",
+          "métricas menos profundas que Garmin"
         ],
-        "url": "https://www.amazon.es/s?k=Amazfit+GTR+4"
+        "url": "https://www.amazon.es/s?k=Amazfit+Active+2"
       },
       {
         "name": "Amazfit Balance",
@@ -2717,9 +2717,9 @@
     "metaDescription": "Guía en español de España para elegir monitores 4K baratos para teletrabajar en 2026: qué mirar, qué evitar y cómo acertar sin pagar de más.",
     "productPicks": [
       {
-        "name": "LG 27UL500-W 27 pulgadas 4K",
+        "name": "LG 27US500-W 27 pulgadas 4K",
         "bestFor": "4K barato y fiable para trabajar",
-        "price": "Consultar precio",
+        "price": "169,00 €",
         "store": "Amazon España",
         "pros": [
           "panel IPS 4K nítido",
@@ -2727,13 +2727,13 @@
           "buen tamaño para escritorio"
         ],
         "cons": [
-          "soporte básico sin ajuste de altura",
-          "sin USB-C"
+          "soporte con ajuste limitado",
+          "revisar puertos si necesitas USB-C"
         ],
-        "url": "https://www.amazon.es/s?k=LG+27UL500-W+27+pulgadas+4K"
+        "url": "https://www.amazon.es/s?k=LG+27US500-W+27+pulgadas+4K"
       },
       {
-        "name": "Samsung ViewFinity S7 27 pulgadas 4K",
+        "name": "Samsung ViewFinity S7 S70D 27 pulgadas 4K",
         "bestFor": "Texto nítido y buen color para oficina",
         "price": "Consultar precio",
         "store": "Amazon España",
@@ -2746,12 +2746,12 @@
           "soporte con ajuste limitado",
           "revisar puertos según tu equipo"
         ],
-        "url": "https://www.amazon.es/s?k=Samsung+ViewFinity+S7+27+pulgadas+4K"
+        "url": "https://www.amazon.es/s?k=Samsung+ViewFinity+S7+S70D+27+pulgadas+4K"
       },
       {
-        "name": "Dell S2722QC 27 pulgadas 4K",
+        "name": "Dell S2725QC 27 pulgadas 4K",
         "bestFor": "4K con USB-C para un solo cable",
-        "price": "Consultar precio",
+        "price": "395,54 €",
         "store": "Amazon España",
         "pros": [
           "USB-C con carga",
@@ -2760,9 +2760,9 @@
         ],
         "cons": [
           "precio algo mayor",
-          "60 Hz, no para gaming"
+          "no está pensado para gaming competitivo"
         ],
-        "url": "https://www.amazon.es/s?k=Dell+S2722QC+27+pulgadas+4K"
+        "url": "https://www.amazon.es/s?k=Dell+S2725QC+27+pulgadas+4K"
       }
     ]
   },
