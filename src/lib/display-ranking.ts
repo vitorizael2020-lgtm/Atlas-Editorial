@@ -1,7 +1,7 @@
 import type { Article } from "./types";
 
 const weakLeadTerms =
-  /(navy|militar|defensa|guerra|submarin|mina naval|drones submarinos|vigilancia maritima)/i;
+  /(navy|militar|ministerio de defensa|defensa (nacional|aerea|antiaerea|antimisiles)|guerra (mundial|naval|fria|de ucrania|en ucrania|rusa|de rusia|de iran|de israel|de gaza|de corea|de vietnam)|submarin|mina naval|drones submarinos|vigilancia maritima)/i;
 
 function haystack(article: Article) {
   return [
