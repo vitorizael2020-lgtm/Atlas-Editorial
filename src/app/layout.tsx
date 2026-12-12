@@ -57,6 +57,28 @@ export default function RootLayout({
           content="dad03742-efc8-4cf2-9c22-38aa6a1b9d53"
           {...{ value: "dad03742-efc8-4cf2-9c22-38aa6a1b9d53" }}
         />
+        {gaMeasurementId || adsenseClientId ? (
+          <Script id="google-consent-defaults" strategy="beforeInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('consent', 'default', {
+                'ad_storage': 'denied',
+                'ad_user_data': 'denied',
+                'ad_personalization': 'denied',
+                'analytics_storage': 'denied',
+                'wait_for_update': 500,
+                'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+              });
+              gtag('consent', 'default', {
+                'ad_storage': 'granted',
+                'ad_user_data': 'granted',
+                'ad_personalization': 'granted',
+                'analytics_storage': 'granted'
+              });
+            `}
+          </Script>
+        ) : null}
         {gaMeasurementId ? (
           <>
             <Script

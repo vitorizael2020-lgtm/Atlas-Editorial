@@ -1,6 +1,6 @@
 import { siteConfig } from "@/lib/content";
 
-const lastUpdated = "14 de mayo de 2026";
+const lastUpdated = "12 de diciembre de 2026";
 
 export const metadata = {
   title: "Politica de Privacidad | La Mejor Eleccion",
@@ -92,10 +92,12 @@ export default function PrivacyPage() {
           My Ad Center
           </a>
           . En Espana y el Espacio Economico Europeo, las cookies no necesarias
-          deben depender del consentimiento correspondiente. Para usuarios del
-          EEE, Reino Unido o Suiza, el sitio debe usar una plataforma de
-          consentimiento compatible con los requisitos de Google antes de
-          solicitar consentimiento para anuncios personalizados.
+          deben depender del consentimiento correspondiente. En el Espacio
+          Economico Europeo, Reino Unido y Suiza, las cookies de analitica,
+          publicidad y afiliados solo se activan si aceptas en el banner de
+          consentimiento; si rechazas o todavia no has elegido, permanecen
+          desactivadas. Para ello el sitio usa una plataforma de
+          consentimiento compatible con los requisitos de Google.
         </p>
 
         <h2 className="text-2xl font-semibold text-slate-900">4. Afiliados</h2>

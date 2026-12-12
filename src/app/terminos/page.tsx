@@ -1,6 +1,6 @@
 import { siteConfig } from "@/lib/content";
 
-const lastUpdated = "14 de mayo de 2026";
+const lastUpdated = "12 de diciembre de 2026";
 
 export const metadata = {
   title: "Terminos de Uso | La Mejor Eleccion",
@@ -47,9 +47,7 @@ export default function TermsPage() {
           adicional para ti.
         </p>
         <p className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-amber-950">
-          En calidad de Afiliado de Amazon, obtengo ingresos por las compras
-          adscritas que cumplen los requisitos aplicables. Tambien podemos
-          obtener ingresos mediante otros programas de afiliados. La existencia
+          Podemos obtener ingresos mediante programas de afiliados. La existencia
           de una comision no garantiza que un producto sea recomendado; la
           decision editorial debe basarse en utilidad, precio, contexto y
           fuentes disponibles.

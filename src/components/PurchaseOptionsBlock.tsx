@@ -16,9 +16,6 @@ export function PurchaseOptionsBlock({
 }) {
   if (!items.length) return null;
 
-  const hasAmazonLink = items.some((item) =>
-    `${item.store} ${item.url}`.toLowerCase().includes("amazon"),
-  );
   const hasImages = items.some((item) => Boolean(item.image));
 
   return (
@@ -140,12 +137,6 @@ export function PurchaseOptionsBlock({
         Los enlaces llevan a busquedas o fichas de tienda para comprobar precio actual.
         No mostramos precio cerrado si puede cambiar por vendedor, envio o disponibilidad.
       </p>
-      {hasAmazonLink ? (
-        <p className="border-t border-slate-200 bg-white px-5 py-3 text-xs leading-5 text-slate-500">
-          En calidad de Afiliado de Amazon, obtenemos ingresos por las compras
-          adscritas que cumplen los requisitos aplicables.
-        </p>
-      ) : null}
     </section>
   );
 }

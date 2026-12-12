@@ -23,10 +23,6 @@ export function AffiliateBox({
   const monetizableItems = items.filter((item) => isMonetizableUrl(item.url));
   if (!monetizableItems.length) return null;
 
-  const hasAmazonLink = monetizableItems.some((item) =>
-    `${item.store} ${item.url}`.toLowerCase().includes("amazon"),
-  );
-
   return (
     <section className="rounded-lg border border-slate-200 bg-white p-5">
       <div className="mb-4 flex items-center justify-between gap-4">
@@ -41,12 +37,6 @@ export function AffiliateBox({
         Podemos recibir una comisión si compras desde estos enlaces. El precio
         final no cambia y la recomendación editorial no depende de esa comisión.
       </p>
-      {hasAmazonLink ? (
-        <p className="mb-4 rounded-md border border-slate-200 bg-slate-50 p-3 text-xs leading-5 text-slate-600">
-          En calidad de Afiliado de Amazon, obtengo ingresos por las compras
-          adscritas que cumplen los requisitos aplicables.
-        </p>
-      ) : null}
       <div className="grid gap-3">
         {monetizableItems.map((item) => {
           const note = publicNote(item.note);

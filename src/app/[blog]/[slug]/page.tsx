@@ -103,9 +103,6 @@ export default async function ArticlePage({
   const topicRail = buildTopicRail(article, blog.recurringTopics);
   const editor = getEditor(article.editorId ?? blog.editorId);
   const buyingOptions = buildBuyingOptions(article);
-  const hasAmazonLink = article.affiliates?.some((item) =>
-    `${item.store} ${item.url}`.toLowerCase().includes("amazon"),
-  );
   const pageStyle = {
     "--blog-accent": blog.accent,
     "--blog-soft": `${blog.accent}18`,
@@ -218,9 +215,6 @@ export default async function ArticlePage({
               Aviso: este articulo puede incluir enlaces de afiliado. Si compras desde
               ellos, podemos recibir una comision sin coste adicional para ti. La
               seleccion editorial no depende de esa comision.
-              {hasAmazonLink
-                ? " En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables."
-                : ""}
             </p>
           ) : null}
 

@@ -1,6 +1,6 @@
 import { siteConfig } from "@/lib/content";
 
-const lastUpdated = "14 de mayo de 2026";
+const lastUpdated = "12 de diciembre de 2026";
 
 export const metadata = {
   title: "Politica Editorial y Afiliados | La Mejor Eleccion",
@@ -80,9 +80,8 @@ export default function EditorialPolicyPage() {
           productos aparecen ni como se valoran.
         </p>
         <p className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-amber-950">
-          En calidad de Afiliado de Amazon, obtengo ingresos por las compras
-          adscritas que cumplen los requisitos aplicables. En cada bloque de
-          compra tambien indicamos cuando un enlace puede ser remunerado.
+          En cada bloque de compra tambien indicamos cuando un enlace puede
+          ser remunerado.
         </p>
 
         <h2 className="text-2xl font-semibold text-slate-900">6. Correcciones</h2>
